@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dokploy Deployment Demo</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      padding: 40px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+      width: 90%;
+      max-width: 700px;
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin-bottom: 15px;
+      line-height: 1.7;
+    }
+
+    .status {
+      margin-top: 25px;
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 50px;
+      background: #22c55e;
+      color: white;
+      font-weight: bold;
+      box-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .bg-glow {
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(59,130,246,0.25), transparent);
+      filter: blur(80px);
+      z-index: -1;
+    }
+
+    .bg-glow.one {
+      top: -100px;
+      left: -100px;
+    }
+
+    .bg-glow.two {
+      bottom: -100px;
+      right: -100px;
+      background: radial-gradient(circle, rgba(139,92,246,0.25), transparent);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="bg-glow one"></div>
+  <div class="bg-glow two"></div>
+
+  <div class="container">
+    <h1>Dokploy Deployment Successful 🚀</h1>
+
+    <p>
+      This application was containerized using Docker
+      and deployed successfully through Dokploy on a Docker Swarm environment.
+    </p>
+
+    <p>
+      The deployment demonstrates automated container orchestration,
+      reverse proxy routing, and modern self-hosted PaaS workflows.
+    </p>
+
+    <div class="status">
+      STATUS: RUNNING
+    </div>
+
+    <div class="footer">
+      Deployed by Divanshu | DevOps & Cloud Engineering Lab
+    </div>
+  </div>
+
+</body>
+</html>
